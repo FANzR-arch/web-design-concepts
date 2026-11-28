@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web design and front-end concept explorations by Phil (fictional brands).">
+  <title>Web Design Concepts — Phil</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #fbfaf7;
+      --ink: #171614;
+      --muted: #646058;
+      --line: rgba(23, 22, 20, 0.12);
+      --accent: #b5653d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 28px;
+      margin-bottom: 40px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      font-weight: 600;
+      margin: 0 0 14px;
+    }
+    .lead {
+      max-width: 600px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px 24px 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(23, 22, 20, 0.3);
+      box-shadow: 0 12px 30px rgba(23, 22, 20, 0.06);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .swatch {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 22px;
+      margin: 0 0 8px;
+      letter-spacing: -0.015em;
+    }
+    .card p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    .cta {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">Design &amp; Front-End Explorations</p>
+      <h1>Web Design Concepts</h1>
+      <p class="lead">Three standalone static web concepts built for fictional brands — covering 3D e-commerce, energy operations dashboards, and SaaS marketing.</p>
+    </header>
+
+    <section class="grid" aria-label="Concept projects">
+      <a class="card" href="./kilnhouse/">
+        <div>
+          <div class="swatch" style="background:#b5653d"></div>
+          <span class="tag">E-commerce · 3D Stoneware</span>
+          <h2>Kilnhouse</h2>
+          <p>Small-batch ceramics studio &amp; storefront with interactive 3D stoneware and tactile warm-paper art direction.</p>
+        </div>
+        <span class="cta">Open Kilnhouse →</span>
+      </a>
+
+      <a class="card" href="./gridwave/">
+        <div>
+          <div class="swatch" style="background:#0e1116; border: 2px solid #c3dd8c"></div>
+          <span class="tag">Operations · Dashboard</span>
+          <h2>Gridwave</h2>
+          <p>Building-energy and occupancy telemetry workspace with dark-mode visual hierarchy and live-style data views.</p>
+        </div>
+        <span class="cta">Open Gridwave →</span>
+      </a>
+
+      <a class="card" href="./nomvo/">
+        <div>
+          <div class="swatch" style="background:#2f5bff"></div>
+          <span class="tag">SaaS · Marketing Site</span>
+          <h2>Nomvo</h2>
+          <p>Meeting-to-action workspace landing page featuring interactive transcript-to-plan demos and Swiss grid layouts.</p>
+        </div>
+        <span class="cta">Open Nomvo →</span>
+      </a>
+    </section>
+
+    <footer>
+      <span>Design &amp; front-end by <a href="https://rzcthink.top">Phil (rzcthink.top)</a>. Fictional brands &amp; data.</span>
+      <a href="https://github.com/FANzR-arch/web-design-concepts">View on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
